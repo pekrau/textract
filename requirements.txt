@@ -37,7 +37,7 @@ pyperclip==1.11.0
 python-bidi==0.6.7
 python-dotenv==1.2.1
 PyYAML==6.0.3
-requests==2.32.5
+requests==2.33.0
 scikit-image==0.26.0
 scipy==1.17.0
 setuptools==80.9.0
